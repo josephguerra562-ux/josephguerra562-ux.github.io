@@ -1,0 +1,1 @@
+import{C as e,D as t,E as n,O as r}from"./index-SPEEJlFE.js";async function i(){let i=n.getState(),a=e(i);return r(a)?!0:(await i.confirmar({titulo:`Hace falta la licencia`,texto:t(a),boton:`Ver licencia`})&&i.irA(`ajustes`),!1)}export{i as t};

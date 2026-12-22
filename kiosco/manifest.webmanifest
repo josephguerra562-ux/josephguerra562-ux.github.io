@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Kiosco y Tienda",
+  "short_name": "Kiosco y Tienda",
+  "description": "Programa para kiosco y tienda: lector de código de barras, venta por peso, fiado, caja y existencias.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#eef3f8",
+  "theme_color": "#eef3f8",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "business",
+    "food",
+    "productivity"
+  ]
+}

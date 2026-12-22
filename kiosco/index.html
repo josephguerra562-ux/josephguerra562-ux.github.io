@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#eef3f8" />
+    <meta name="description" content="Programa para kiosco y tienda: lector de código de barras, venta por peso, fiado, caja y existencias." />
+    <link rel="icon" href="./icono.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icono-192.png" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Kiosco y Tienda" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="format-detection" content="telephone=no" />
+    <title>Kiosco y Tienda</title>
+    <style>html,body{background:#eef3f8;margin:0}.arranque{color:#1c4f86;flex-direction:column;justify-content:center;align-items:center;gap:14px;height:100vh;font-family:system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Noto Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif;display:flex}.arranque svg{width:64px;height:64px;animation:1.2s ease-in-out infinite latir}@keyframes latir{50%{opacity:.7;transform:scale(.92)}}</style>
+    <script type="module" crossorigin src="./assets/index-Din_n38s.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-BLXQ4ufn.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-ChxloCSj.css">
+  </head>
+  <body>
+    <div id="root">
+      <div class="arranque">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="23" fill="#1c4f86" /><g><path d="M15 23 h18 v11.500 a1.500 1.500 0 0 1 -1.500 1.500 h-15 a1.500 1.500 0 0 1 -1.500 -1.500 z" fill="#eef5fc"/><rect x="18" y="26.500" width="6" height="5" rx="0.800" fill="#1c4f86"/><rect x="26.500" y="26.500" width="4" height="9.500" rx="0.800" fill="#ffc24b"/><path d="M14.500 12.500 h19 l3.500 8 a3.250 3.250 0 0 1 -6.500 0 a3.250 3.250 0 0 1 -6.500 0 a3.250 3.250 0 0 1 -6.500 0 a3.250 3.250 0 0 1 -6.500 0 z" fill="#ffffff"/><path d="M19.300 12.500 h4.700 v8 a3.250 3.250 0 0 1 -6.500 0 z M28.700 12.500 h4.800 l3.500 8 a3.250 3.250 0 0 1 -6.500 0 z" fill="#ffc24b"/></g></svg>
+        <b>Abriendo…</b>
+      </div>
+    </div>
+    <div id="zona-impresion"></div>
+    <script>
+      /* Navegadores muy antiguos (Internet Explorer, Chrome viejo): en vez de una pantalla en blanco, se explica qué hacer */
+      function cafeteriaNavegadorViejo() {
+        var r = document.getElementById('root');
+        if (window.__cafeteriaLista || !r) return;
+        r.innerHTML =
+          '<div class="arranque" style="padding:20px;text-align:center"><b style="font-size:20px">Este navegador es muy antiguo para la app</b>' +
+          '<span>Abre esta misma dirección en <b>Google Chrome</b> o <b>Microsoft Edge</b>.<br>En Windows 7 u 8: Chrome 109 o Firefox 115 ESR. Internet Explorer no sirve.</span>' +
+          '<span style="font-size:20px;font-weight:bold">' + location.href.split('#')[0] + '</span></div>';
+      }
+      setTimeout(cafeteriaNavegadorViejo, 20000);
+    </script>
+    <script nomodule>
+      cafeteriaNavegadorViejo();
+    </script>
+  </body>
+</html>

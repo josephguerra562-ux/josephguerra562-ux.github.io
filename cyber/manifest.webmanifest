@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Cyber Control",
+  "short_name": "Cyber Control",
+  "description": "Programa para cyber: tiempo por computadora, tarifas, prepago, ventas, caja e inventario.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1eff8",
+  "theme_color": "#f1eff8",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "business",
+    "food",
+    "productivity"
+  ]
+}

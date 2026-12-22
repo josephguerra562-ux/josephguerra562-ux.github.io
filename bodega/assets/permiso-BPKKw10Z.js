@@ -1,0 +1,1 @@
+import{D as e,E as t,S as n,T as r}from"./index-Smrya5JE.js";async function i(){let i=r.getState(),a=n(i);return e(a)?!0:(await i.confirmar({titulo:`Hace falta la licencia`,texto:t(a),boton:`Ver licencia`})&&i.irA(`ajustes`),!1)}export{i as t};

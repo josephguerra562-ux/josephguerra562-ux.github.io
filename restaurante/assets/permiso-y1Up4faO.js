@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-BLXQ4ufn.js";import{A as t,O as n,T as r,k as i}from"./index-Cla4khR-.js";var a=e({puedeRegistrar:()=>o});async function o(){let e=n.getState(),a=r(e);return t(a)?!0:(await e.confirmar({titulo:`Hace falta la licencia`,texto:i(a),boton:`Ver licencia`})&&e.irA(`ajustes`),!1)}export{o as n,a as t};

@@ -1,0 +1,38 @@
+{
+  "id": "./",
+  "name": "Restaurante POS",
+  "short_name": "Restaurante POS",
+  "description": "Programa para restaurante: mesas, comandas a cocina, cuentas divididas, caja e inventario.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7efe9",
+  "theme_color": "#f7efe9",
+  "lang": "es",
+  "icons": [
+    {
+      "src": "icono.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "business",
+    "food",
+    "productivity"
+  ]
+}
